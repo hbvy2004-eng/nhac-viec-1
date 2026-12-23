@@ -1,0 +1,59 @@
+﻿QUẢN LÝ NHẮC VIỆC - Công an Phường An Lạc
+Người soạn chương trình: Huỳnh Bá Vỹ
+
+Có hai cách dùng chung. Hai cách có dữ liệu riêng, không tự trộn với nhau, nên hãy chọn một cách làm chính.
+  Cách A: thư mục chia sẻ, dùng tệp NhacViec.exe, chỉ cho máy tính Windows cùng mạng.
+  Cách B: trang web trên Netlify, dùng được trên điện thoại và máy tính, có đăng nhập.
+
+------------------------------------------------------------
+CÁCH A. THƯ MỤC CHIA SẺ
+------------------------------------------------------------
+1. Chép tệp NhacViec.exe vào một thư mục riêng, ví dụ Nhac-viec, rồi chia sẻ thư mục đó trong mạng cơ quan với quyền đọc và ghi.
+2. Mỗi người mở thư mục chia sẻ và bấm đúp NhacViec.exe. Mọi máy thấy chung dữ liệu, thay đổi hiện ra sau vài giây.
+3. Chỉ chia sẻ tệp NhacViec.exe. Không chép tệp MA-CAI-DAT.txt vào thư mục chia sẻ.
+
+Lưu ý:
+- Cách này không có đăng nhập. Ai mở được thư mục thì xem và sửa được mọi việc.
+- Không dùng được trên điện thoại.
+- Máy chứa thư mục phải đang bật.
+- Không dùng thư mục đồng bộ như OneDrive, Google Drive, Zalo cho nhiều người cùng ghi, vì có thể sinh ra nhiều bản dữ liệu khác nhau.
+- Dữ liệu nằm trong tệp nhac-viec-du-lieu.json cạnh chương trình. Bản sao mỗi ngày nằm trong thư mục sao-luu.
+- Tệp .exe chưa có chữ ký số, nên Windows có thể hiện bảng xanh "Windows protected your PC". Bấm More info, rồi Run anyway. Phần mềm diệt virus của cơ quan có thể chặn, khi đó cần người quản trị mạng cho phép.
+
+------------------------------------------------------------
+CÁCH B. TRANG WEB TRÊN NETLIFY
+------------------------------------------------------------
+Bước 1. Đưa trang lên mạng
+  a. Mở app.netlify.com và ĐĂNG NHẬP trước. Phải đăng nhập thì Netlify mới chạy phần máy chủ dữ liệu.
+  b. Mở app.netlify.com/drop và kéo cả thư mục dua-len-netlify thả vào đó. Không kéo riêng thư mục public bên trong.
+  c. Chờ đến khi Netlify báo xong và cho địa chỉ dạng https://ten-trang.netlify.app
+
+Bước 2. Tạo tài khoản quản lý, làm ngay sau bước 1
+  Mở địa chỉ trang, nhập mã trong tệp MA-CAI-DAT.txt, rồi đặt tên đăng nhập và mật khẩu. Mã chỉ dùng được một lần.
+
+Bước 3. Cho mọi người vào được
+  Dự án mới trên Netlify mặc định là riêng tư, chỉ bạn xem được. Trên trang Netlify của dự án, bấm Make public.
+  Hoặc vào Project configuration > General > Visitor access > Project visibility, chọn public rồi lưu.
+  Người lạ có địa chỉ cũng chỉ thấy màn hình đăng nhập.
+
+Bước 4. Thêm cán bộ
+  Vào thẻ Cán bộ, bấm "Thêm cán bộ theo danh sách", dán họ tên và đội từ Excel. Trang tự tạo tên đăng nhập và mật khẩu tạm.
+  Bấm "Sao chép tin gửi" để gửi riêng cho từng người. Lần đầu đăng nhập, mỗi người tự đặt mật khẩu mới.
+  Cán bộ chỉ thấy việc của mình và chỉ sửa được tiến độ, kết quả, ghi chú.
+
+Bước 5. Mở trang web trong NhacViec.exe (không bắt buộc)
+  Mở NhacViec.exe, bấm Dữ liệu, dán địa chỉ trang vào ô "Địa chỉ trang".
+
+Nếu trang báo chưa có máy chủ, hoặc báo chưa được cài xong:
+  Netlify đã nhận tệp nhưng chưa chạy phần máy chủ. Hãy mở thư mục cach-du-phong, bấm đúp CAI-DAT-NETLIFY.bat, đăng nhập Netlify khi trình duyệt mở ra và chờ chữ XONG. Cách này tạo một trang mới có địa chỉ mới. Xóa trang cũ trên Netlify nếu không dùng.
+
+Chi phí và giới hạn của gói miễn phí Netlify (theo tài liệu Netlify, tháng 12/2026):
+- 300 điểm mỗi tháng. Mỗi lần đưa trang lên tốn 15 điểm, 10.000 lượt gọi tốn 2 điểm.
+- Ước tính 58 người, mỗi người mở trang khoảng 30 phút mỗi ngày làm việc, tốn khoảng 40 đến 60 điểm mỗi tháng. Đây là con số tính thử, chưa đo thực tế.
+- Nếu hết điểm, Netlify tạm ngừng trang đến kỳ sau. Dữ liệu trên trang cập nhật sau mỗi 30 giây, không phải tức thì.
+- Trang chỉ kêu chuông khi đang mở. Muốn điện thoại nhắc cả khi đóng trang, bấm Xem ở từng việc rồi chọn "Nhắc trên lịch điện thoại".
+
+------------------------------------------------------------
+TRƯỚC KHI NHẬP DỮ LIỆU THẬT
+------------------------------------------------------------
+Cần cơ quan đồng ý trước khi đưa tên cán bộ và công việc thật lên Netlify, vì dữ liệu nằm trên máy chủ nước ngoài. Không nhập nội dung bí mật nhà nước. Không gửi mật khẩu cho ai.
